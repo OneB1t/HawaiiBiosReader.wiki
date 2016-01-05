@@ -1,1 +1,1 @@
-Welcome to the HawaiiBiosReader wiki!
+Welcome to user manual for HawaiiBiosReader
